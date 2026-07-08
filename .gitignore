@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# redditreader runtime files
+config.json
+state.json
+state.json.tmp
+output/
+logs/

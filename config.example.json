@@ -1,0 +1,7 @@
+{
+  "subreddits": ["python", "learnpython"],
+  "user_agent": "linux:redditreader:v1.0 (by /u/yourusername)",
+  "output_dir": "output",
+  "state_file": "state.json",
+  "request_delay_seconds": 1.5
+}
