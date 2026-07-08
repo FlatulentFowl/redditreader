@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redditreader"
+version = "1.0.0"
+description = "Daily CLI that reports new posts and comments in configured subreddits since the last run, via Reddit's public JSON endpoints."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = [
+    "requests>=2.28",
+]
+
+[project.scripts]
+redditreader = "redditreader.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["redditreader*"]
